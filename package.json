@@ -1,0 +1,19 @@
+{
+  "name": "sleep-cycle-calc",
+  "version": "0.1.0",
+  "description": "Sleep-cycle wake-up and bedtime calculator (90-minute cycles).",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "keywords": [
+    "sleep",
+    "health",
+    "calculator"
+  ]
+}
